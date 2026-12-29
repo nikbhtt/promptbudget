@@ -1,0 +1,23 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "promptbudget"
+version = "0.1.0"
+description = "Profile LLM prompt tokens by section and estimate how much prefix caching, reordering and trimming would save"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+authors = [{name = "Nikhil Bhatt"}]
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7"]
+tiktoken = ["tiktoken>=0.7"]
+
+[project.scripts]
+promptbudget = "promptbudget.cli:main"
+
+[tool.setuptools]
+packages = ["promptbudget"]
